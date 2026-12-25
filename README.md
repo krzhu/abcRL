@@ -6,6 +6,8 @@ This is the source codes for our paper "Exploring Logic Optimizations with Reinf
 
 The authors include [Keren Zhu](https://krz.engineer), Mingjie Liu, Hao Chen, Zheng Zhao and David Z. Pan.
 
+**Correction to Section 4.3 (Table 2).** We performed **5 complete RL runs per benchmark**. The paper incorrectly states that we performed 10.
+
 --------
 # Prerequsites
 
